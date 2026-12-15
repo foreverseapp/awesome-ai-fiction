@@ -33,6 +33,7 @@ English version → [README.md](README.md)
 - [Friends & Fables](https://fables.gg) — 浏览器端桌面 RPG：AI 主持人 "Franz" 按 D&D 5e SRD 规则跑团，带战斗地图和长期设定记忆；免费档限每日回合数，订阅解锁不限量；支持单人或最多六人组队。
 - [NovelAI](https://novelai.net) — 订阅制故事生成器（仅试用无永久免费档），模型自研训练；带 lorebook 上下文管理，另附动漫风图像生成。
 - [Perchance AI 故事生成器](https://perchance.org/ai-story-generator) — Perchance 生成器平台上的免费故事写手，无需注册登录；逐段生成、逐段引导方向；社区共建、广告支持。
+- [Private Fiction](https://github.com/bironran/private-fiction-pwa-v2) — 采用 MIT 许可的开源互动小说写作工具。可以在浏览器里一边写正文，一边在独立的对话栏里和 AI 商量情节，作品加密保存在本机。
 - [StoryLord](https://www.gennovel.app/zh-cn) — 网页应用：上传已有小说（TXT/DOCX/Markdown），AI 保持原著文风续写或改写；积分制，注册送 100 积分；支持含中文在内的 9 种语言。
 
 ## 作者向写作套件
