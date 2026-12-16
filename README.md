@@ -34,6 +34,7 @@ These tools take a story that already exists — your draft, an imported novel, 
 - [NovelAI](https://novelai.net) — Subscription storyteller (free trial only) built on models trained in-house, with lorebook context management and anime-style image generation alongside text.
 - [Ouba](https://www.ouba.art) — Reader-first AI interactive fiction and romance storytelling platform on web, iOS, and Android; readers steer branching narratives with choices or free text, free tier with optional paid packs.
 - [Perchance AI Story Generator](https://perchance.org/ai-story-generator) — Free, no-login story writer on the Perchance generator platform; generates paragraph by paragraph with user steering; community-built and ad-supported.
+- [Private Fiction](https://github.com/bironran/private-fiction-pwa-v2) — MIT-licensed web app for interactive fiction. Writers can discuss plot ideas with an AI coauthor in a separate conversation and save their stories in an encrypted local vault.
 - [StoryLord](https://www.gennovel.app/en) — Web app that imports an existing novel (TXT/DOCX/Markdown) and continues or rewrites it in the original style; credit-based with 100 free credits on signup; supports 9 languages including Chinese.
 
 ## Writing Suites for Authors
