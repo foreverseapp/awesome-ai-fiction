@@ -6,7 +6,7 @@
 
 **Why it exists.** This space is fragmented across app stores, GitHub, Discord, and Chinese app markets, and products in it shut down quietly and often. General "AI tools" directories mix fiction tools with marketing-copy generators; this list only covers fiction.
 
-**Maintenance.** Every link was manually checked on **2026-07-18**. Dead or discontinued services get a `status:` tag or are removed rather than silently kept (see [CONTRIBUTING.md](CONTRIBUTING.md)). Entries are alphabetical within each category; nothing is pinned or bolded.
+**Maintenance.** Every link was manually checked on **2026-12-16**. Dead or discontinued services get a `status:` tag or are removed rather than silently kept (see [CONTRIBUTING.md](CONTRIBUTING.md)). Entries are alphabetical within each category; nothing is pinned or bolded.
 
 中文版 → [README.zh.md](README.zh.md)
 
@@ -29,7 +29,7 @@ These tools take a story that already exists — your draft, an imported novel, 
 - [AI Dungeon](https://aidungeon.com) — Text-adventure platform by Latitude, running since 2019; free tier plus subscriptions that unlock stronger models and longer memory; scenarios and multiplayer included.
 - [AI Novelist (AIのべりすと)](https://ai-novel.com) — Japanese-language storyteller by Bit192, trained from scratch on a 2 TB+ corpus; usable free in the browser, premium tiers add larger models; generated content is free for commercial use per its terms.
 - [Caiyun Xiaomeng (彩云小梦)](https://if.caiyunai.com) — Chinese continuation writer by Caiyun Tech (web + iOS/Android) with genre styles, world-entry settings, and character chat; free daily quota plus paid membership. Its international edition Dreamily was shut down on 2026-04-21.
-- [Foreverse](https://foreverse.app) — Android reader that imports local TXT/EPUB novels and continues them from any selected passage; every AI continuation is kept as a branch beside the original text. BYOK across 60+ providers with keys stored on-device; also runs SillyTavern-format character cards (see [Roleplay](#tavern-frontends--roleplay-platforms)).
+- [Foreverse](https://foreverse.app) — Native Android and iOS reader that imports local TXT/EPUB novels and continues them from any selected passage; every AI continuation is kept as a branch beside the original text. BYOK across 60+ providers with keys stored on-device; also runs SillyTavern-format character cards (see [Roleplay](#tavern-frontends--roleplay-platforms) and [GitHub hub](https://github.com/foreverse-app/foreverse)).
 - [Friends & Fables](https://fables.gg) — Browser tabletop RPG with an AI game master ("Franz") running D&D 5e SRD rules, battlemaps, and persistent lore; free tier with a daily turn cap plus subscription tiers; solo or parties up to six players.
 - [NovelAI](https://novelai.net) — Subscription storyteller (free trial only) built on models trained in-house, with lorebook context management and anime-style image generation alongside text.
 - [Ouba](https://www.ouba.art) — Reader-first AI interactive fiction and romance storytelling platform on web, iOS, and Android; readers steer branching narratives with choices or free text, free tier with optional paid packs.
@@ -60,11 +60,14 @@ Author-facing suites wrap an LLM in the scaffolding long-form fiction needs — 
 ### Frontends (self-hosted / BYOK)
 
 - [Agnai](https://agnai.chat) — Open-source multi-user roleplay platform usable hosted or self-hosted; supports AI Horde, OpenAI-compatible, NovelAI, and other backends; development active as of mid-2026.
-- [Foreverse](https://foreverse.app) — Android client that imports SillyTavern-format character cards (chara_card_v3), lorebooks, regex scripts, and Quick Reply automations next to its novel reader; BYOK-first, no subscription required for the app itself.
+- [ChatterUI](https://github.com/Vali-98/ChatterUI) — Open-source React Native Android client for local GGUF inference (llama.cpp) and remote OpenAI-compatible APIs; imports SillyTavern character cards and lorebooks.
+- [Foreverse](https://foreverse.app) — Native Android and iOS client that imports SillyTavern-format character cards (`chara_card` v1–v3 PNG/JSON/.charx), lorebooks, regex scripts, presets, and Quick Reply sets next to its branching novel reader; BYOK across 60+ providers, no monthly subscription. [Hub](https://github.com/foreverse-app/foreverse).
 - [KoboldAI Lite](https://lite.koboldai.net) — Zero-install web UI for story, adventure, and chat modes; connects to KoboldCpp, the volunteer AI Horde, and various cloud APIs.
+- [LettuceAI](https://lettuceai.app) — Open-source cross-platform (Android, Windows, macOS, Linux) privacy-first BYOK roleplay and storytelling client with long-term memory and 20+ provider presets. [Source](https://github.com/LettuceAI/app).
 - [RisuAI](https://risuai.net) — Open-source cross-platform client (web, desktop, mobile web); its author drafted the Character Card V3 spec, so CharX assets and V3 decorators work natively. [Source](https://github.com/kwaroran/RisuAI).
 - [SillyTavern](https://sillytavern.app) — Self-hosted Node.js roleplay frontend, open-source under AGPL-3.0, connecting to most local and cloud LLM APIs; large extension ecosystem (vector storage, TTS, image gen). [Source](https://github.com/SillyTavern/SillyTavern).
 - [TavernAI](https://tavernai.net) — The original "tavern" UI that SillyTavern forked from; rebuilt from scratch as TavernAI 2 in June 2026, now a portable Windows/Linux app with branching chat structure and a prompt manager. [Source](https://github.com/TavernAI/TavernAI).
+- [Tavo](https://tavoai.dev) — Native iOS and Android BYOK roleplay client supporting SillyTavern character cards, presets, and lorebooks; one-time or optional Pro features without hosted model markup.
 
 ### Hosted platforms
 
@@ -75,6 +78,7 @@ Author-facing suites wrap an LLM in the scaffolding long-form fiction needs — 
 - [JanitorAI](https://janitorai.com) — Hosted card platform with a free in-house model (JanitorLLM) and a documented proxy system for your own API key (OpenRouter, DeepSeek, etc.); optional Pro subscription.
 - [PygmalionAI](https://pygmalion.chat) — Self-funded open project: free hosted chat plus open-weight roleplay models (Pygmalion-3 12B, Eleusis-12B, Apache-2.0) released on Hugging Face.
 - [SpicyChat](https://spicychat.ai) — Hosted roleplay platform with user-created characters; free tier plus subscriptions that remove queues; adult content allowed behind age verification.
+- [Trystique](https://trystique.ai/) — Browser-based interactive AI roleplay platform for adults (18+) supporting single- and multi-character stories plus character image generation; freemium web app.
 
 ## AI Companions
 
@@ -85,6 +89,7 @@ Companion apps optimize for a persistent relationship rather than one-off scenes
 - [Nomi](https://nomi.ai) — Companion app whose marketed focus is long-term memory and group chats; free tier plus subscription.
 - [Replika](https://replika.com) — Launched in 2017, one of the earliest mainstream AI companions; avatar-based, freemium with a Pro subscription.
 - [RizzMaster](https://rizzmaster.net) — AI dating sim for iOS where you swipe, match, and text characters with persistent memory while a relationship meter moves on every message across nine levels, from Level 0 to Rizz Master; characters can ghost or permanently block you. Free with a daily message limit, premium subscription lifts it; no account required, 15 languages.
+- [Sammi: AI Girlfriend](https://sammiai.app/) — Android companion app for fictional character text chat, voice interaction, customization and creative roleplay; free download with in-app purchases.
 - [Talkie](https://www.talkie-ai.com) — International edition of MiniMax's Xingye; free to use, monetized through a Talkie+ subscription and collectible "Soul Cards"; after the original app's US App Store removal, the current iOS listing is titled "Talkie Lab".
 - [Xingye (星野)](https://www.xingyeai.com) — MiniMax's Chinese companion/roleplay community app (mobile-only, no web chat); users create and share agents with custom persona, voice, and appearance.
 - [Zhumengdao (筑梦岛)](https://zhumengdao.com) — Chinese companion app from the Yuewen (阅文) ecosystem, operated by Shanghai Zhumengdao AI Technology; custom "dream companion" characters, multi-character group chats, and scenario "small theater" play; iOS/Android.
@@ -120,8 +125,11 @@ Character cards are portable JSON payloads embedded in PNG files, so a persona a
 
 - [AI Character Cards](https://aicharactercards.com) — Directory of downloadable character cards with SFW/NSFW filtering and direct PNG downloads.
 - [AI Character Editor](https://desune.moe/aichared/) — Browser-based editor for creating and editing character-card PNGs; no install or account required.
+- [character-card-skills](https://github.com/foreverse-app/character-card-skills) — Open-source (MIT/CC-BY-4.0) agent skills for authoring English and Chinese roleplay character cards, plus 18 original cards and calibrated AI-flavor detectors.
 - [character-card-spec-v2](https://github.com/malfoyslastname/character-card-spec-v2) — The Character Card V2 specification (JSON embedded in PNG) that most frontends implement; defines fields like `description`, `first_mes`, and embedded character books.
 - [character-card-spec-v3](https://github.com/kwaroran/character-card-spec-v3) — The V3/CharX draft specification extending V2 with assets, decorators, and a zip container format; implemented natively by RisuAI.
+- [character-card-tools](https://github.com/foreverse-app/character-card-tools) — Open-source (MIT) zero-dependency TypeScript library and CLI for inspecting PNG/JSON/.charx cards, converting between v1/v2/v3, diffing cards, and simulating lorebook triggers and regex scripts.
+- [Foreverse Labs](https://foreverse.app/labs) — Free, browser-local tools (no login or file upload) for editing CCv3 cards, auditing lorebook triggers, checking macros/MVU scripts, converting card formats, and estimating BYOK token costs.
 - [RisuRealm](https://realm.risuai.net) — RisuAI's public hub for sharing character cards, browsable standalone on the web.
 
 ## Benchmarks & Evaluation
@@ -131,11 +139,13 @@ How to compare models for fiction without trusting vibes: judge-scored writing b
 - [AI Story Apps Benchmark 2026](https://github.com/ouba-studio/ai-story-apps-benchmark-2026) — CC-BY-4.0 dataset benchmarking 10 consumer AI story apps on time-to-first-story, free-tier turn limits, ad frames, reply latency, and 15-turn memory recall; archived on Harvard Dataverse (DOI `10.7910/DVN/YEBHQR`).
 - [EQ-Bench Creative Writing / Longform](https://eqbench.com/creative_writing_longform.html) — LLM-judged longform writing leaderboard tracking slop (over-used "GPT-isms"), repetition, and quality degradation across a long piece; the slop-scoring tool is open source.
 - [Fiction.liveBench](https://fiction.live/stories/Fiction-liveBench-Mar-25-2025/oQdzQvKHw8JyXbN87) — Long-context comprehension benchmark built from real serialized web fiction; tests the same story at increasing context lengths and is re-published periodically with new frontier models.
+- [Foreverse Fiction Bench](https://foreverse.app/research/fiction-bench) — Multi-model long-fiction continuation evaluation (20-round chains across genres) with double-blind human review, failure taxonomy, and open methodology ([repo](https://github.com/foreverseapp/webnovel-continuation-bench)).
 - [LLM Creative Story-Writing Benchmark](https://github.com/lechmazur/writing) — Each model must weave 10 assigned elements (character, object, tone…) into a short story; scored by head-to-head story-pair comparisons across a panel of LLM evaluators.
 - [NoCha](https://novelchallenge.github.io/) — Claim-verification benchmark over 67 recently published full-length novels (1,001 true/false minimal pairs); recent books are used deliberately so models cannot rely on training-data memory.
 
 ## Related Resources
 
+- [awesome-sillytavern-mobile](https://github.com/foreverse-app/awesome-sillytavern-mobile) — Curated, neutral guide to running SillyTavern or using SillyTavern cards on Android and iOS.
 - [SillyTavern Docs](https://docs.sillytavern.app) — Official documentation; also the most complete public reference for tavern concepts (world info, macros, instruct templates).
 - [r/SillyTavernAI](https://www.reddit.com/r/SillyTavernAI/) — Community hub for tavern-style roleplay; weekly model discussion megathreads double as a practical "which model for RP" tracker.
 - [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA/) — The main community for running open-weight models locally, including creative-writing finetune discussion.

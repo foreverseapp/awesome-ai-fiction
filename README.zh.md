@@ -6,7 +6,7 @@
 
 **为什么做。** 这个领域的工具散落在应用商店、GitHub、Discord 和国内各应用市场，而且产品悄悄停服是常态。通用"AI 工具导航"会把写小说和写营销文案的工具混在一起——这份清单只收小说方向。
 
-**维护声明。** 全部链接于 **2026-07-18** 逐条人工核验。死链或停服的服务会打 `status:` 标注或直接移除，不做无声保留（见 [CONTRIBUTING.md](CONTRIBUTING.md)）。每个分类内按名称字母序排列，不置顶、不加粗。
+**维护声明。** 全部链接于 **2026-12-16** 逐条人工核验。死链或停服的服务会打 `status:` 标注或直接移除，不做无声保留（见 [CONTRIBUTING.md](CONTRIBUTING.md)）。每个分类内按名称字母序排列，不置顶、不加粗。
 
 English version → [README.md](README.md)
 
@@ -29,7 +29,7 @@ English version → [README.md](README.md)
 - [AI Dungeon](https://aidungeon.com) — Latitude 旗下文字冒险平台，2019 年上线运营至今；免费档 + 订阅解锁更强模型和更长记忆；带剧本（scenario）和多人模式。
 - [AIのべりすと（AI Novelist）](https://ai-novel.com) — Bit192 出品的日语故事生成器，模型用 2TB+ 语料从零训练；浏览器免费可用，付费会员解锁更大模型；按其条款生成内容可商用。
 - [彩云小梦](https://if.caiyunai.com) — 彩云科技的中文续写平台（网页 + iOS/Android），2021 年上线；多种续写风格、世界设定词条、角色对话；免费额度 + 会员订阅。其海外版 Dreamily 已于 2026-04-21 停止服务并删除用户数据。
-- [Foreverse（新梦）](https://foreverse.cn) — 安卓端阅读器：导入本地 TXT/EPUB 小说后，划选任意段落让 AI 续写、改写、配图，每次续写保留为原文旁的独立分支；BYOK 自带 60+ 供应商 Key（密钥只存本机），也兼容 SillyTavern 角色卡（见[酒馆分类](#酒馆前端与角色扮演平台)）。
+- [Foreverse（新梦）](https://foreverse.cn) — 安卓与 iOS 原生阅读器：导入本地 TXT/EPUB 小说后，划选任意段落让 AI 续写、改写、配图，每次续写保留为原文旁的独立分支；BYOK 自带 60+ 供应商 Key（密钥只存本机），也兼容 SillyTavern 角色卡（见[酒馆分类](#酒馆前端与角色扮演平台)与 [GitHub 主页](https://github.com/foreverse-app/foreverse)）。
 - [Friends & Fables](https://fables.gg) — 浏览器端桌面 RPG：AI 主持人 "Franz" 按 D&D 5e SRD 规则跑团，带战斗地图和长期设定记忆；免费档限每日回合数，订阅解锁不限量；支持单人或最多六人组队。
 - [NovelAI](https://novelai.net) — 订阅制故事生成器（仅试用无永久免费档），模型自研训练；带 lorebook 上下文管理，另附动漫风图像生成。
 - [Ouba](https://www.ouba.art) — 面向读者的 AI 互动小说与恋爱故事平台（网页 + iOS/Android）；支持预设分支选项与自由输入续写，提供免登录免费额度与付费点券包。
@@ -60,11 +60,14 @@ English version → [README.md](README.md)
 ### 前端（自托管 / BYOK）
 
 - [Agnai](https://agnai.chat) — 开源多用户角色扮演平台，官方托管站与自部署皆可；支持 AI Horde、OpenAI 兼容、NovelAI 等多种后端；截至 2026 年年中仍在活跃开发。
-- [Foreverse（新梦）](https://foreverse.cn) — 安卓客户端：SillyTavern 生态的角色卡（chara_card_v3）、世界书、正则脚本、Quick Reply 自动化可整套导入手机，与小说阅读器同居一个 App；BYOK 优先，应用本体不收订阅费。
+- [ChatterUI](https://github.com/Vali-98/ChatterUI) — 开源 React Native 安卓客户端，支持本机 GGUF 推理（llama.cpp）与远程 OpenAI 兼容 API，可导入 SillyTavern 角色卡与世界书。
+- [Foreverse（新梦）](https://foreverse.cn) — 安卓与 iOS 原生客户端：SillyTavern 生态的角色卡（`chara_card` v1–v3 PNG/JSON/.charx）、世界书、正则脚本、预设与 Quick Reply 可整套导入手机，与分支小说阅读器同居一个 App；BYOK 支持 60+ 供应商，无月费订阅。[主页](https://github.com/foreverse-app/foreverse)。
 - [KoboldAI Lite](https://lite.koboldai.net) — 免安装网页 UI，提供 story / adventure / chat 三种模式；可连 KoboldCpp、志愿算力网络 AI Horde 和多家云 API。
+- [LettuceAI](https://lettuceai.app) — 开源跨平台（Android / Windows / macOS / Linux）隐私优先 BYOK 角色扮演客户端，带长期记忆并内置 20+ 模型供应商。[源码](https://github.com/LettuceAI/app)。
 - [RisuAI](https://risuai.net) — 开源跨平台客户端（网页 / 桌面 / 移动网页）；作者即 Character Card V3 规范起草人，CharX 资产与 V3 装饰器原生支持。[源码](https://github.com/kwaroran/RisuAI)。
 - [SillyTavern](https://sillytavern.app) — 自托管 Node.js 角色扮演前端，AGPL-3.0 开源，几乎可接一切本地与云端 LLM API；扩展生态庞大（向量记忆、TTS、生图）。[源码](https://github.com/SillyTavern/SillyTavern)。
 - [TavernAI](https://tavernai.net) — SillyTavern 的前身、"酒馆" UI 的原型；2026 年 6 月推倒重写为 TavernAI 2，现为便携版 Windows/Linux 应用，带分支式聊天结构与统一提示词管理器。[源码](https://github.com/TavernAI/TavernAI)。
+- [Tavo](https://tavoai.dev) — 原生 iOS 与安卓 BYOK 角色扮演客户端，支持 SillyTavern 角色卡、预设与世界书，自带 API Key 无模型加价。
 
 ### 托管平台
 
@@ -75,6 +78,7 @@ English version → [README.md](README.md)
 - [JanitorAI](https://janitorai.com) — 托管卡片平台：免费自研模型（JanitorLLM）打底，官方文档化的 proxy 通道支持自带 API Key（OpenRouter、DeepSeek 等）；另有 Pro 订阅。
 - [PygmalionAI](https://pygmalion.chat) — 自筹资金的开源项目：托管聊天站免费，同时在 Hugging Face 放出开源权重扮演模型（Pygmalion-3 12B、Eleusis-12B，Apache-2.0）。
 - [SpicyChat](https://spicychat.ai) — 托管角色扮演平台，角色用户自建；免费档 + 去排队订阅；成人内容需年龄验证后开放。
+- [Trystique](https://trystique.ai/) — 面向成人（18+）的浏览器端 AI 互动角色扮演平台，支持单人及多角色剧情与角色生图，提供免费档与付费档。
 
 ## AI 伴侣
 
@@ -85,6 +89,7 @@ English version → [README.md](README.md)
 - [Nomi](https://nomi.ai) — 主打长期记忆与群聊的伴侣应用；免费档 + 订阅。
 - [Replika](https://replika.com) — 2017 年上线，最早出圈的 AI 伴侣之一；3D 形象养成，免费 + Pro 订阅。
 - [RizzMaster](https://rizzmaster.net) — iOS 上的 AI 恋爱模拟游戏：左右滑动匹配后，与拥有持久记忆的角色互发消息，每条消息都会改变好感度，从 Level 0 一路升到 Rizz Master 共九级，角色也可能已读不回甚至永久拉黑你。免费档有每日消息上限，订阅后解除；无需注册账号，支持 15 种语言。
+- [Sammi: AI Girlfriend](https://sammiai.app/) — Joy Fun 发布的安卓 AI 角色陪伴应用，提供文字聊天、语音互动、角色定制和剧情扮演；Google Play 可免费下载，含应用内购买。
 - [Talkie](https://www.talkie-ai.com) — MiniMax 星野的国际版；免费可玩，变现走 Talkie+ 订阅与 "Soul Card" 收集卡牌；原 App 在美区 App Store 下架后，现行 iOS 上架名为 "Talkie Lab"。
 - [星野](https://www.xingyeai.com) — MiniMax（稀宇科技）旗下中文 AI 智能体社区（2023 年 9 月上线，仅移动端无网页聊天）：用户自建智能体的形象、声音、人设并分享到社区，主打沉浸剧情与情感陪伴。
 - [筑梦岛](https://zhumengdao.com) — 阅文系（上海筑梦岛人工智能科技）AI 伴侣 App："梦中人"自定义人设、多角色群聊、小剧场情境对话；iOS/Android。
@@ -120,8 +125,11 @@ English version → [README.md](README.md)
 
 - [AI Character Cards](https://aicharactercards.com) — 角色卡目录站，SFW/NSFW 分区，卡片 PNG 直链下载。
 - [AI Character Editor](https://desune.moe/aichared/) — 浏览器端角色卡 PNG 编辑器，免安装免注册。
+- [character-card-skills](https://github.com/foreverse-app/character-card-skills) — 开源（MIT / CC-BY-4.0）中英双语角色卡创作 Agent 技能包、18 张原创角色卡与校准过的 AI 味检测器。
 - [character-card-spec-v2](https://github.com/malfoyslastname/character-card-spec-v2) — Character Card V2 规范（PNG 内嵌 JSON），绝大多数前端实现的就是它；定义 `description`、`first_mes`、内嵌世界书等字段。
 - [character-card-spec-v3](https://github.com/kwaroran/character-card-spec-v3) — V3/CharX 规范草案：在 V2 之上扩展资产、装饰器与 zip 容器格式；RisuAI 原生实现。
+- [character-card-tools](https://github.com/foreverse-app/character-card-tools) — 开源（MIT）零依赖 TypeScript 工具库与命令行工具：支持 PNG/JSON/.charx 体检、v1/v2/v3 互转、角色卡 Diff 与世界书触发/正则模拟。
+- [Foreverse Labs](https://foreverse.cn/zh/labs) — 免费浏览器本地工具箱（免登录不上传文件），提供 CCv3 角色卡编辑器、世界书触发调试、MVU/正则检查、格式转换与 BYOK 账单计算器。
 - [RisuRealm](https://realm.risuai.net) — RisuAI 的公开角色卡分享站，可独立于客户端在网页浏览。
 
 ## 评测基准
@@ -131,11 +139,13 @@ English version → [README.md](README.md)
 - [AI Story Apps Benchmark 2026](https://github.com/ouba-studio/ai-story-apps-benchmark-2026) — CC-BY-4.0 开源评测数据集，实测 10 款消费级 AI 互动故事应用的首段开读耗时、免费轮数墙、广告帧、响应延迟及 15 轮上下文记忆；永久存档于 Harvard Dataverse（DOI `10.7910/DVN/YEBHQR`）。
 - [EQ-Bench Creative Writing / Longform](https://eqbench.com/creative_writing_longform.html) — LLM 评审的长文写作榜：追踪 slop（AI 高频套话）、复读率和长文后段质量衰减；配套 slop 检测工具开源。
 - [Fiction.liveBench](https://fiction.live/stories/Fiction-liveBench-Mar-25-2025/oQdzQvKHw8JyXbN87) — 用真实连载网文构建的长上下文理解基准：同一故事按不同上下文长度切档测试，定位模型在多长上下文开始"读不懂"；随新模型定期重发。
+- [Foreverse Fiction Bench](https://foreverse.cn/zh/research/fiction-bench) — 多模型长篇小说 20 轮连续续写双盲人工评测榜，含三大长跑失效模式分析与开源方法论（[仓库](https://github.com/foreverseapp/webnovel-continuation-bench)）。
 - [LLM Creative Story-Writing Benchmark](https://github.com/lechmazur/writing) — 命题写作：每个模型必须把 10 个指定要素（角色 / 物件 / 基调……）织进一篇短故事；由多个 LLM 评审对同题故事两两对比打分。
 - [NoCha](https://novelchallenge.github.io/) — 基于 67 本新近出版长篇小说的论断核验基准（1,001 组真 / 假最小对）；刻意选新书，堵死模型靠训练数据背答案的路。
 
 ## 延伸资源
 
+- [awesome-sillytavern-mobile](https://github.com/foreverse-app/awesome-sillytavern-mobile) — 手机玩酒馆（SillyTavern）全路线中立索引，汇总 Termux、安卓打包壳与原生兼容 App。
 - [SillyTavern Docs](https://docs.sillytavern.app) — 官方文档，也是酒馆概念（世界书、宏、instruct 模板）最完整的公开参考。
 - [r/SillyTavernAI](https://www.reddit.com/r/SillyTavernAI/) — 酒馆玩家社区；每周模型讨论楼是事实上的"角色扮演用哪个模型"追踪器。
 - [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA/) — 本地跑开源权重模型的主社区，含创意写作微调模型讨论。
