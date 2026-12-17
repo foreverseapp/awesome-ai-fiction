@@ -146,6 +146,7 @@ How to compare models for fiction without trusting vibes: judge-scored writing b
 ## Related Resources
 
 - [awesome-sillytavern-mobile](https://github.com/foreverse-app/awesome-sillytavern-mobile) — Curated, neutral guide to running SillyTavern or using SillyTavern cards on Android and iOS.
+- [CharacterAIBots](https://characteraibots.com/character-ai-bot-list) — Filter roleplay characters by platform and type, then compare their difficulty and opening scenarios.
 - [SillyTavern Docs](https://docs.sillytavern.app) — Official documentation; also the most complete public reference for tavern concepts (world info, macros, instruct templates).
 - [r/SillyTavernAI](https://www.reddit.com/r/SillyTavernAI/) — Community hub for tavern-style roleplay; weekly model discussion megathreads double as a practical "which model for RP" tracker.
 - [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA/) — The main community for running open-weight models locally, including creative-writing finetune discussion.
