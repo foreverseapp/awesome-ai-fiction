@@ -146,6 +146,7 @@ English version → [README.md](README.md)
 ## 延伸资源
 
 - [awesome-sillytavern-mobile](https://github.com/foreverse-app/awesome-sillytavern-mobile) — 手机玩酒馆（SillyTavern）全路线中立索引，汇总 Termux、安卓打包壳与原生兼容 App。
+- [CharacterAIBots](https://characteraibots.com/character-ai-bot-list) — 可按平台和角色类型筛选，比较每个角色的扮演难度，再从角色页挑一个情境开场。
 - [SillyTavern Docs](https://docs.sillytavern.app) — 官方文档，也是酒馆概念（世界书、宏、instruct 模板）最完整的公开参考。
 - [r/SillyTavernAI](https://www.reddit.com/r/SillyTavernAI/) — 酒馆玩家社区；每周模型讨论楼是事实上的"角色扮演用哪个模型"追踪器。
 - [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA/) — 本地跑开源权重模型的主社区，含创意写作微调模型讨论。
