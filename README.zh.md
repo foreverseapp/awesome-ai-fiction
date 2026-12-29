@@ -100,6 +100,7 @@ English version → [README.md](README.md)
 
 - [abogen](https://github.com/denizsafak/abogen) — 开源（MIT）：EPUB/PDF/文本转音频并生成同步字幕，引擎为 Kokoro-82M；字幕粒度可在逐词到逐句之间自选。
 - [Audiblez](https://github.com/santinic/audiblez) — 开源 CLI/GUI：用 Kokoro-82M 音色把 EPUB 转成分章节的有声书文件，本地 CPU/GPU 皆可跑。
+- [AudioSmith](https://actnow.dev/audiosmith) — 开源（AGPL-3.0）Mac 应用：把 EPUB、DOCX 或 TXT 书稿读成带章节的 M4B 有声书，用 `[voice:名字]` 标签给每个角色配自己的声音。模型在本机运行，只支持 Apple 芯片，没有 Windows 和 Linux 版。
 - [ElevenLabs](https://elevenlabs.io) — 商业 TTS：语音克隆、按积分订阅计费；免费的 ElevenReader App 可朗读电子书和 PDF。
 - [epub2tts](https://github.com/aedocw/epub2tts) — 开源 Python 管线：EPUB 转带章节的 M4B 有声书，引擎可选（Coqui XTTS、OpenAI TTS、微软 Edge 音色）。
 - [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) — Apache-2.0 开源权重 TTS 模型，8200 万参数，CPU 也能推理；是上面 abogen 与 Audiblez 的底层引擎。

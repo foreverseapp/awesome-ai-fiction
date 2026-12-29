@@ -100,6 +100,7 @@ Fiction listening splits into commercial reader apps and open-source pipelines. 
 
 - [abogen](https://github.com/denizsafak/abogen) — Open-source (MIT) converter from EPUB/PDF/text to audio with synchronized subtitles, built on Kokoro-82M; subtitle granularity is configurable from word-level to sentence-level.
 - [Audiblez](https://github.com/santinic/audiblez) — Open-source CLI/GUI that converts EPUBs into chaptered audiobook files using Kokoro-82M voices; runs locally on CPU or GPU.
+- [AudioSmith](https://actnow.dev/audiosmith) — Open-source (AGPL-3.0) Mac app that narrates EPUB, DOCX or TXT books into chaptered M4B audiobooks, with `[voice:NAME]` tags to give each character their own voice. Runs local models on Apple silicon only; no Windows or Linux version.
 - [ElevenLabs](https://elevenlabs.io) — Commercial TTS with voice cloning, priced by credit-based subscriptions; its free ElevenReader app reads ebooks and PDFs aloud.
 - [epub2tts](https://github.com/aedocw/epub2tts) — Open-source Python pipeline that narrates EPUBs into chaptered M4B audiobooks with a choice of engines (Coqui XTTS, OpenAI TTS, MS Edge voices).
 - [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) — Apache-2.0 open-weight TTS model with 82M parameters; small enough for CPU inference; the engine behind abogen and Audiblez above.
